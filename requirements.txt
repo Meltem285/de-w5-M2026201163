@@ -1,0 +1,5 @@
+numpy
+pandas
+pyarrow
+pyspark>=3.5,<5
+duckdb
