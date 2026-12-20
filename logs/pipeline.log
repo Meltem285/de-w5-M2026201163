@@ -1,0 +1,36 @@
+2026-12-20 23:01:06,071 INFO SESSION name=w5_M2026201163 master=local[*] shuffle_partitions=200 spark_ui=http://DESKTOP-50J3PQQ:4040
+2026-12-20 23:01:07,450 INFO Closing down clientserver connection
+2026-12-20 23:02:39,071 INFO SESSION name=w5_M2026201163 master=local[*] shuffle_partitions=200 spark_ui=http://DESKTOP-50J3PQQ:4040
+2026-12-20 23:02:43,331 INFO METRIC name=raw_count seconds=2.198
+2026-12-20 23:02:43,460 INFO DATA row_count=5361059 partitions=8
+2026-12-20 23:02:56,945 INFO METRIC name=invalid_fares seconds=1.487
+2026-12-20 23:03:00,789 INFO METRIC name=noncanonical_payments seconds=3.842
+2026-12-20 23:03:00,789 INFO CLEANING invalid_negative_fare=10853 noncanonical_payment=1339494 payment_variants=[('CARD ', 1339494), ('app', 1341593), ('card', 1340082), ('cash', 1339890)]
+2026-12-20 23:03:02,051 INFO PLAN name=broadcast_join path=logs\broadcast_join_plan.txt
+2026-12-20 23:03:02,068 INFO PLAN_DETAIL name=broadcast_join +- * BroadcastHashJoin Inner BuildRight (8)
+2026-12-20 23:03:02,068 INFO PLAN_DETAIL name=broadcast_join (8) BroadcastHashJoin [codegen id : 2]
+2026-12-20 23:03:16,563 INFO METRIC name=broadcast_join_aggregation seconds=14.494
+2026-12-20 23:03:16,832 INFO PLAN name=non_broadcast_join path=logs\non_broadcast_join_plan.txt
+2026-12-20 23:03:16,855 INFO PLAN_DETAIL name=non_broadcast_join +- * SortMergeJoin Inner (11)
+2026-12-20 23:03:16,855 INFO PLAN_DETAIL name=non_broadcast_join (11) SortMergeJoin [codegen id : 5]
+2026-12-20 23:04:03,898 INFO METRIC name=non_broadcast_join_aggregation seconds=47.042
+2026-12-20 23:04:21,058 INFO SQL_EQUIVALENCE result=PASS
+2026-12-20 23:04:26,496 INFO METRIC name=zone_groupby_materialize seconds=5.321
+2026-12-20 23:04:28,441 INFO SKEW zone=18 trips=3116440 total=5350206 share_percent=58.2490 groupby_seconds=5.321
+2026-12-20 23:04:53,009 INFO METRIC name=salted_two_stage_aggregation seconds=24.451
+2026-12-20 23:05:03,374 INFO METRIC name=unsalted_zone_aggregation seconds=10.365
+2026-12-20 23:05:03,377 INFO SALTING buckets=16 equality=PASS seconds=24.451
+2026-12-20 23:05:06,013 INFO METRIC name=shuffle_partitions_200 seconds=2.570
+2026-12-20 23:05:06,631 INFO METRIC name=shuffle_partitions_8 seconds=0.617
+2026-12-20 23:05:10,146 INFO METRIC name=two_aggregations_uncached seconds=3.514
+2026-12-20 23:05:22,464 INFO METRIC name=cache_materialization seconds=12.270
+2026-12-20 23:05:24,212 INFO METRIC name=two_aggregations_cached seconds=1.748
+2026-12-20 23:05:24,217 INFO PERFORMANCE shuffle_200=2.570 shuffle_8=0.617 uncached=3.514 cache_fill=12.270 cached_actions=1.748
+2026-12-20 23:05:24,647 INFO METRIC name=duckdb_zone_aggregation seconds=0.177
+2026-12-20 23:05:24,649 INFO DUCKDB_EQUIVALENCE result=PASS seconds=0.177 spark_unsalted_seconds=0.617
+2026-12-20 23:05:39,425 INFO LAKE day_directories=84 parquet_files=84 output=lake\district_day
+2026-12-20 23:05:45,305 INFO PLAN name=partition_pruning path=logs\partition_pruning_plan.txt
+2026-12-20 23:05:45,396 INFO PLAN_DETAIL name=partition_pruning PartitionFilters: [isnotnull(pickup_day#1027), (pickup_day#1027 = 2026-01-03)]
+2026-12-20 23:05:45,787 INFO METRIC name=partition_pruned_day_count seconds=0.390
+2026-12-20 23:05:45,787 INFO PRUNING day=2026-01-03 rows=12
+2026-12-20 23:05:46,370 INFO Closing down clientserver connection
