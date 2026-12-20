@@ -1,0 +1,7 @@
+﻿PowerShell command output (not a screenshot):
+PS C:\Users\SQL\Desktop\de-w5-M2026201163> whoami
+desktop-50j3pqq\sql
+PS C:\Users\SQL\Desktop\de-w5-M2026201163> Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz'
+2026-12-20 23:07:30 +04:00
+PS C:\Users\SQL\Desktop\de-w5-M2026201163> python gen_w5.py 2026201163
+Created trips_2026201163/ and zones_2026201163.csv (163 zones)
